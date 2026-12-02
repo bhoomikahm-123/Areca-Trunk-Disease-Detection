@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+*.zip
+dataset/
+results/
+backend/uploads/
+.DS_Store
